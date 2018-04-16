@@ -2,4 +2,4 @@
 
 * [Viajante](Viajante)
 * Dono de hotel
-* Adminitrador
+* Administrador
